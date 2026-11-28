@@ -20,7 +20,7 @@ uvicorn main:app --reload
 
 # Gebrauch
 
-bei der url: http://127.0.0.1:8000/notizen/*
+bei der url: http://127.0.0.1:8000/notizen
 
 /schreiben (Notizen schreiben, body: id, titel und notiz)
 
