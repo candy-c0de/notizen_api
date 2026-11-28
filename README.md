@@ -1,43 +1,22 @@
-## notizen_api
-Eine Notizen API zum speichern von Notizen via JSON
+# notizen_api
+Eine Notizen API zum Speichern von Notizen via JSON
 
-# Instalation
+## Installation
+*(Hinweis: Befehle sind für Linux ausgelegt)*
 
-Achtung: Die befehle sind alle auf Linux ausgelegt.
+* **Python & venv:** `sudo apt update && sudo apt install python3 python3-venv` gefolgt von `python3 -m venv .venv` und `source .venv/bin/activate`
+* **Bibliotheken:** `pip install fastapi pydantic uvicorn`
+* **Server starten** (im Ordner von `main.py`): `uvicorn main:app --reload`
 
-python3 muss installiert sein:
-```sudo apt update && sudo apt install python3```
+## Gebrauch
+Basis-URL: `http://127.0.0`
 
-venv installieren und aktivieren:
-```python3 -m venv .venv```
-```source .venv/bin/activate```
+* `POST /schreiben` (Body: `id`, `titel`, `notiz`)
+* `GET /{id}` (Notiz per ID abrufen)
+* `DELETE /löschen/{id}` (Notiz per ID löschen)
+* `GET /zeigen` (Alle Notizen mit ID und Titel anzeigen)
 
-Folgende Biblioteken müssen installiert sein:
-```pip install fastapi pydantic uvicorn```
-
-uvicorn aktivieren (im gleichem File wo sich main.py befindet):
-```uvicorn main:app --reload```
-
-# Gebrauch
-
-bei der url: http://127.0.0.1:8000/notizen
-
-POST /schreiben (Notizen schreiben, body: id, titel und notiz)
-
-GET /{id} (Notiz per id abrufen)
-
-DELETE /löschen/{id} (Notiz via id löschen)
-
-GET /zeigen (alle Notizen Id und Titel werden angezeigt)
-
-Beispiel zur Verwendung in der backend_test.py Datei
-
-
-
-
-
-
-
+*(Vollständige Code-Blöcke und Beispiele zur `backend_test.py` entnehmen Sie bitte der ursprünglichen Dokumentation in.)*
 
 
 
