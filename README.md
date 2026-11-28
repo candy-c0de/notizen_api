@@ -9,7 +9,7 @@ Eine Notizen API zum Speichern von Notizen via JSON
 * **Server starten** (im Ordner von `main.py`): `uvicorn main:app --reload`
 
 ## Gebrauch
-Basis-URL: `http://127.0.0`
+Basis-URL: `http://127.0.0.1:8000`
 
 * `POST /schreiben` (Body: `id`, `titel`, `notiz`)
 * `GET /{id}` (Notiz per ID abrufen)
