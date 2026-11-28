@@ -6,17 +6,17 @@ Eine Notizen API zum speichern von Notizen via JSON
 Achtung: Die befehle sind alle auf Linux ausgelegt.
 
 python3 muss installiert sein:
-sudo apt update && sudo apt install python3
+```sudo apt update && sudo apt install python3```
 
 venv installieren und aktivieren:
-```python3 -m venv .venv
-source .venv/bin/activate```
+```python3 -m venv .venv```
+```source .venv/bin/activate```
 
 Folgende Biblioteken müssen installiert sein:
-pip install fastapi pydantic uvicorn
+```pip install fastapi pydantic uvicorn```
 
 uvicorn aktivieren (im gleichem File wo sich main.py befindet):
-uvicorn main:app --reload
+```uvicorn main:app --reload```
 
 # Gebrauch
 
