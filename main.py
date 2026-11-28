@@ -21,9 +21,6 @@ class Entwurf(BaseModel):
     titel: str
     notiz: str
 
-@app.get("/")
-def startseite():
-    return FileResponse("index.html")
 
 @app.get("/notizen/zeigen")
 def zeigen():
