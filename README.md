@@ -9,8 +9,8 @@ python3 muss installiert sein:
 sudo apt update && sudo apt install python3
 
 venv installieren und aktivieren:
-``python3 -m venv .venv
-source .venv/bin/activate``
+```python3 -m venv .venv
+source .venv/bin/activate```
 
 Folgende Biblioteken müssen installiert sein:
 pip install fastapi pydantic uvicorn
