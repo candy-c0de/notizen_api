@@ -4,7 +4,7 @@ Eine Notizen API zum Speichern von Notizen via JSON
 ## Installation
 *(Hinweis: Befehle sind für Linux ausgelegt)*
 
-* **Python & venv:** `sudo apt update && sudo apt install python3 python3-venv` gefolgt von `python3 -m venv .venv` und `source .venv/bin/activate`
+* **Python & venv:** `sudo apt update && sudo apt install python3` gefolgt von `python3 -m venv .venv` und `source .venv/bin/activate`
 * **Bibliotheken:** `pip install fastapi pydantic uvicorn`
 * **Server starten** (im Ordner von `main.py`): `uvicorn main:app --reload`
 
