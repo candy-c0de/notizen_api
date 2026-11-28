@@ -15,15 +15,19 @@ sudo apt update && sudo apt install python3
 Folgende Biblioteken müssen installiert sein:
 pip install fastapi pydantic json uvicorn
 
-uvicorn aktivieren:
+uvicorn aktivieren (im gleichem File wo sich main.py befindet):
 uvicorn main:app --reload
 
 # Gebrauch
 
 bei der url: http://127.0.0.1:8000/notizen/*
+
 /schreiben (Notizen schreiben, body: id, titel und notiz)
+
 /{id} (Notiz per id abrufen)
+
 /löschen/{id} (Notiz via id löschen)
+
 /zeigen (alle Notizen Id und Titel werden angezeigt)
 
 Beispiel zur Verwendung in der backend_test.py Datei
